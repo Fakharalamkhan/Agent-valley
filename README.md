@@ -1,4 +1,4 @@
-# Agent Valley: Modular Multi-Agent AI System
+﻿# Agent Valley: Modular Multi-Agent AI System
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-REST_API-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -51,7 +51,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-ai-agent-system/
+Agent-valley/
 ├── main.py                 # FastAPI application and endpoints
 ├── requirements.txt        # Python dependencies
 ├── system_check.py         # Environment and health checks
@@ -70,7 +70,7 @@ ai-agent-system/
 
 ```bash
 git clone https://github.com/Fakharalamkhan/Agent-valley.git
-cd Agent-valley/ai-agent-system
+cd Agent-valley
 pip install -r requirements.txt
 ```
 
